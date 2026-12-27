@@ -16,5 +16,7 @@ pressing c makes you crouch.
 THIS GAME IS NOT FINISHED AND IT INCLUDES SOFTLOCKS. PLEASE DON'T JUMP OFF THE MAP.
 After 5 rooms, the last rooms dissapears and you win. you have to press alt + f4 to exit :3
 
+Gemini has guided me with doing some things, otherwise I could not even make a coin script.. 😰
+
 Credits:
 - Whisperkitty
