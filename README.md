@@ -24,3 +24,5 @@ I have written all code by myself tho.
 
 Credits:
 - Whisperkitty
+-  https://www.youtube.com/watch?v=v_ncMFEoHTg&t
+-  Gemini
