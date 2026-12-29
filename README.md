@@ -2,7 +2,8 @@
 
 <img width="960" height="535" alt="image" src="https://github.com/user-attachments/assets/a35c6f32-8bb2-47cf-9b7b-a3ca76147bd8" />
 
-I'm making a backrooms game to figure out how unity works. It is kinda ass but it doesnt matter. It's a platformer!
+I'm making a backrooms game to figure out how unity works. At this point it is not the best. I will try to improve the game and actually deliver something more playable.
+This game is mostly a test to find out how unity's code engine works. That's why I have not spend alot of time on materials, actual levels, etc.
 
 How to play:
 Go to releases, download the zip file, extract it, and run the .exe file.
