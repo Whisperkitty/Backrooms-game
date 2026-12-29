@@ -7,6 +7,7 @@ This game is mostly a test to find out how unity's code engine works. That's why
 
 How to play:
 Go to releases, download the zip file, extract it, and run the .exe file.
+You can also play it here: https://enderpawz.itch.io/backrooms-platformer-game
 
 Controls:
 wasd/arrow keys: movement.
@@ -14,7 +15,7 @@ Mouse: look around
 Shift: running
 pressing c: crouch
 
-THIS GAME IS NOT FINISHED AND IT INCLUDES SOFTLOCKS. PLEASE DON'T JUMP OFF THE MAP.
+THIS GAME IS NOT FINISHED AND IT INCLUDES SOFTLOCKS. PLEASE DO NOT JUMP OFF THE MAP.
 After 5 rooms, the last rooms dissapears and you win. you have to press alt + f4 to exit :3
 ( I have not added a win screen yet, this will come in v2! )
 
