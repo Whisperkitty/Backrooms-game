@@ -5,15 +5,15 @@
 I'm making a backrooms game to figure out how unity works. At this point it is not the best. I will try to improve the game and actually deliver something more playable.
 This game is mostly a test to find out how unity's code engine works. That's why I have not spend alot of time on materials, actual levels, etc.
 
-How to play:
-Go to releases, download the zip file, extract it, and run the .exe file.
+How to play: <br>
+Go to releases, download the zip file, extract it, and run the .exe file. <br>
 You can also play it here: https://enderpawz.itch.io/backrooms-platformer-game
 
-Controls:
-wasd/arrow keys: movement.
-Mouse: look around
-Shift: running
-pressing c: crouch
+Controls: <br>
+wasd/arrow keys: movement. <br>
+Mouse: look around <br>
+Shift: running <br>
+pressing c: crouch <br>
 
 THIS GAME IS NOT FINISHED AND IT INCLUDES SOFTLOCKS. PLEASE DO NOT JUMP OFF THE MAP.
 After 5 rooms, the last rooms dissapears and you win. you have to press alt + f4 to exit :3
