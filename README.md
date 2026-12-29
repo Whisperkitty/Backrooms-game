@@ -18,7 +18,8 @@ THIS GAME IS NOT FINISHED AND IT INCLUDES SOFTLOCKS. PLEASE DON'T JUMP OFF THE M
 After 5 rooms, the last rooms dissapears and you win. you have to press alt + f4 to exit :3
 ( I have not added a win screen yet, this will come in v2! )
 
-Gemini has guided me with doing some things, otherwise I could not even make a coin script.. 😰
+AI usage: Gemini has guided me with doing some things. Without it I couldn't even make a coin script.. 😰
+I have written all code by myself tho.
 
 Credits:
 - Whisperkitty
