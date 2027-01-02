@@ -6,8 +6,8 @@ I'm making a backrooms game to figure out how unity works. At this point it is n
 This game is mostly a test to find out how unity's code engine works. That's why I have not spend alot of time on materials, actual levels, etc.
 
 How to play: <br>
-Go to releases, download the zip file, extract it, and run the .exe file. <br>
-You can also play it here: https://enderpawz.itch.io/backrooms-platformer-game
+You can play my game here: https://enderpawz.itch.io/backrooms-platformer-game <br>
+Or you can download the source code, put it in a new unity project and press play. I recommend doing it through the link.
 
 Controls: <br>
 wasd/arrow keys: movement. <br>
